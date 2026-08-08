@@ -1,0 +1,4 @@
+# Java Collections Learning
+Interactive Chinese tutorial for java.util collections.
+Site: learning-java-collections
+Topics: List, Set, Map, Queue, concurrent collections, selection patterns
